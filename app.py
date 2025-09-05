@@ -4,7 +4,7 @@ import pandas as pd
 
 @st.cache_resource
 def load_model():
-    return pickle.load(open("/content/rfc_model (1).pkl", "rb"))
+    return pickle.load(open("credit_card_model.pkl", "rb"))
 
 model = load_model()
 
